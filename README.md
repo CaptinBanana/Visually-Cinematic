@@ -69,7 +69,6 @@ Heavy visuals shouldn't mean choppy frame rates. Under the hood, the pack runs o
 * [Camera Overhaul](https://modrinth.com/mod/cameraoverhaul)
 * [Cinematic Zoom (Fabric)](https://modrinth.com/mod/cinematic-zoom-fabric)
 * [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll)
-* [First-person Model](https://modrinth.com/mod/first-person-model)
 * [Flashback](https://modrinth.com/mod/flashback)
 * [Freecam](https://modrinth.com/mod/freecam)
 * [Immersive Panoramas](https://modrinth.com/mod/immersive-panoramas)
@@ -98,7 +97,6 @@ Heavy visuals shouldn't mean choppy frame rates. Under the hood, the pack runs o
 * [Elytra Contrails Mod](https://modrinth.com/mod/elytra-contrails-mod)
 * [Explosive Enhancement](https://modrinth.com/mod/explosive-enhancement)
 * [Fancy World Animations [FWA]](https://modrinth.com/mod/fwa)
-* [Immersive Storms](https://modrinth.com/mod/immersive-storms)
 * [Iris Shaders](https://modrinth.com/mod/iris)
 * [LambDynamicLights - Dynamic Lights](https://modrinth.com/mod/lambdynamiclights)
 * [Make Bubbles Pop](https://modrinth.com/mod/make_bubbles_pop)
@@ -184,6 +182,7 @@ Heavy visuals shouldn't mean choppy frame rates. Under the hood, the pack runs o
 * [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack)
 
 </details>
+
 <details>
 <summary><strong>🖥️ UI, HUD & Quality of Life</strong></summary>
 
@@ -233,7 +232,6 @@ Heavy visuals shouldn't mean choppy frame rates. Under the hood, the pack runs o
 <details>
 <summary><strong>⚡ Performance & Optimisation</strong></summary>
 
-* [Async](https://modrinth.com/mod/async)
 * [AsyncParticles](https://modrinth.com/mod/asyncparticles)
 * [BadOptimizations](https://modrinth.com/mod/badoptimizations)
 * [Chunky](https://modrinth.com/mod/chunky)
@@ -264,6 +262,7 @@ Heavy visuals shouldn't mean choppy frame rates. Under the hood, the pack runs o
 
 * [Complementary Shaders - Reimagined](https://modrinth.com/shaderpack/complementary-reimagined)
 * [(Bee's) Fancy Crops](https://modrinth.com/resourcepack/fancy-crops)
+* [Drigo 3D Lantern's x Punchy](https://modrinth.com/resourcepack/drigo-3d-lanterns-x-punchy)
 * [Enchant Icons](https://modrinth.com/resourcepack/enchant-icons-countxd)
 * [Enchanted Books: Re-covered](https://modrinth.com/resourcepack/enchanted-books-re-covered)
 * [Fluid & Foolish](https://modrinth.com/resourcepack/fluid-foolish)
@@ -273,11 +272,11 @@ Heavy visuals shouldn't mean choppy frame rates. Under the hood, the pack runs o
 * [Fresh Flower Pots](https://modrinth.com/resourcepack/fresh-flower-pots)
 * [Fresh Flower Pots: Rotated](https://modrinth.com/resourcepack/fresh-flower-pots-rotated)
 * [Hyper Punchy](https://modrinth.com/resourcepack/hyper-punchy)
+* [Motschen's Better Leaves](https://modrinth.com/resourcepack/better-leaves)
+* [Os' Colorful Grasses](https://modrinth.com/resourcepack/os-colorful-grasses)
 * [qrafty's Capitalized Font](https://modrinth.com/resourcepack/qraftys-capitalized-font)
 * [Shinier Tools](https://modrinth.com/resourcepack/shinier-tools)
-* [Os' Colorful Grassess](https://modrinth.com/resourcepack/os-colorful-grasses)
 * [Visual: Armor Trims](https://modrinth.com/resourcepack/visual-armor-trims)
-* [xali's Bushy Leaves](https://modrinth.com/resourcepack/xalis-bushy-leaves)
 
 </details>
 
