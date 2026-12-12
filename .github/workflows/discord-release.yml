@@ -1,0 +1,44 @@
+name: Post Custom Release to Discord
+on:
+  release:
+    types: [published]
+
+jobs:
+  announce-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Custom Discord Release Embed
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_ANNOUNCEMENTS_WEBHOOK }}
+          TAG_NAME: ${{ github.event.release.tag_name }}
+          RELEASE_NAME: ${{ github.event.release.name }}
+          RELEASE_URL: ${{ github.event.release.html_url }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+          AUTHOR_NAME: ${{ github.event.release.author.login }}
+        run: |
+          TITLE="${RELEASE_NAME:-$TAG_NAME}"
+          BODY="${RELEASE_BODY:-No release notes provided.}"
+          if [ "${#BODY}" -gt 4000 ]; then
+            BODY="${BODY:0:4000}..."
+          fi
+
+          jq -n \
+            --arg username "Visually Cinematic Releases" \
+            --arg title "New Release : $TITLE" \
+            --arg url "$RELEASE_URL" \
+            --arg desc "$BODY" \
+            --arg tag "$TAG_NAME" \
+            --arg author "$AUTHOR_NAME" \
+            '{
+              username: $username,
+              embeds: [{
+                title: $title,
+                url: $url,
+                description: $desc,
+                color: 3447003,
+                fields: [
+                  { name: "Version Tag", value: $tag, inline: true },
+                  { name: "Published By", value: $author, inline: true }
+                ]
+              }]
+            }' | curl -H "Content-Type: application/json" -d @- "$WEBHOOK_URL"
