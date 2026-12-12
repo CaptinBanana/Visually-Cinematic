@@ -1,0 +1,44 @@
+name: Post GitHub Issues to Discord Forum
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  post-to-forum:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Forum Post via Webhook
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_ISSUES_WEBHOOK }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          THREAD_TITLE=$(printf "#%s: %s" "$ISSUE_NUMBER" "$ISSUE_TITLE" | cut -c1-95)
+          BODY="${ISSUE_BODY:-No description provided.}"
+          if [ "${#BODY}" -gt 4000 ]; then
+            BODY="${BODY:0:4000}..."
+          fi
+
+          jq -n \
+            --arg username "Visually Cinematic Issues" \
+            --arg thread_name "$THREAD_TITLE" \
+            --arg title "Issue #$ISSUE_NUMBER : $ISSUE_TITLE" \
+            --arg url "$ISSUE_URL" \
+            --arg desc "$BODY" \
+            --arg author "$ISSUE_AUTHOR" \
+            '{
+              username: $username,
+              thread_name: $thread_name,
+              embeds: [{
+                title: $title,
+                url: $url,
+                description: $desc,
+                color: 15548997,
+                fields: [
+                  { name: "Reported By", value: $author, inline: true }
+                ]
+              }]
+            }' | curl -H "Content-Type: application/json" -d @- "$WEBHOOK_URL"
