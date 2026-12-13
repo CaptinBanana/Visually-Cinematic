@@ -17,9 +17,6 @@ key_key.optigui.inspect:key.keyboard.f12:
 key_key.presencefootsteps.settings:key.keyboard.unknown:
 key_key.presencefootsteps.toggle:key.keyboard.unknown:
 key_key.presencefootsteps.debug_toggle:key.keyboard.unknown:
-key_key.punchy.open_main_menu:key.keyboard.f8:
-key_key.punchy.inspect:key.keyboard.unknown:
-key_key.punchy_studio.open:key.keyboard.f6:
 key_key.raised.options:key.keyboard.unknown:
 key_key.reachbehind.toggle_reaching_behind_blocks:key.keyboard.unknown:
 key_key.trade_cycling.cycle_trades:key.keyboard.c:
@@ -34,11 +31,16 @@ key_key.travelersbackpack.toggle_upgrade_3:key.keyboard.unknown:
 key_iris.keybind.wireframe:key.keyboard.unknown:
 key_key.fancytoasts.config_menu:key.keyboard.unknown:
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown:
+key_key.do_a_barrel_roll.toggle_enabled:key.keyboard.unknown:
+key_key.punchy.open_main_menu:key.keyboard.f10:
+key_key.punchy.inspect:key.keyboard.unknown:
+key_key.punchy_studio.open:key.keyboard.f6:
 key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.unknown:
+key_key.punchy_moves.camera_toggle_v:key.keyboard.v:
+key_key.punchy_moves.camera_editor:key.keyboard.unknown:
 key_key.punchy_moves.free_camera:key.keyboard.o:
 key_key.punchy_moves.emote_menu:key.keyboard.unknown:
 key_key.punchy_moves.emote.hello:key.keyboard.unknown:
 key_key.punchy_moves.emote.hello_b:key.keyboard.unknown:
 key_key.punchy_moves.emote.cool_emote:key.keyboard.unknown:
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.unknown:
-key_key.do_a_barrel_roll.toggle_enabled:key.keyboard.unknown:
